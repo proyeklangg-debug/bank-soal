@@ -134,7 +134,7 @@ const pin=()=>LS.pai2_pin||PIN;
 /* ===== GOOGLE SHEETS CLOUD =====
    Isi URL Web App Apps Script setelah deploy. Contoh berakhiran /exec.
 */
-const GAS_URL='TEMPEL_URL_WEB_APP_APPS_SCRIPT_DI_SINI';
+const GAS_URL='https://script.google.com/macros/s/AKfycbwXPBTN1a5CZs7aUH7ZOMUcX8nLRSuPrHZwR_4y6DoG/dev';
 let cloudBusy=false;
 function cloudReady(){return GAS_URL.startsWith('https://script.google.com/macros/s/')&&GAS_URL.endsWith('/exec')}
 function cloudPost(payload){
